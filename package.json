@@ -1,0 +1,16 @@
+{
+  "name": "ding_demo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "cross-env DEBUG=app* nodemon --delay 0 ./index.js"
+  },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "cross-env": "^7.0.3",
+    "lodash": "^4.17.21",
+    "moment": "^2.29.4",
+    "nodemon": "^2.0.22"
+  }
+}
